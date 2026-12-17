@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">SigmaCalc</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_history">Calculation History</string>
+    <string name="cd_toggle_theme">Toggle Light and Dark Theme</string>
+    <string name="cd_cursor_left">Move Cursor Left</string>
+    <string name="cd_cursor_right">Move Cursor Right</string>
+    <string name="cd_copy_result">Copy Result</string>
+    <string name="cd_all_symbols">Open All Mathematical Symbols</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_clear_search">Clear Search</string>
+    <string name="cd_backspace">Backspace</string>
+
+    <!-- Labels & Actions -->
+    <string name="label_symbols">All ∑</string>
+    <string name="title_symbol_library">Mathematical Symbols</string>
+    <string name="subtitle_symbol_library">Calculus, series, special functions &amp; complex operators</string>
+    <string name="hint_search_symbols">Search ∫, zeta, gamma, floor, nCr...</string>
+    <string name="category_all">All</string>
+    <string name="empty_symbols_search">No matching symbols found</string>
+    <string name="badge_guided">Builder</string>
+    <string name="label_quick_insert_into_field">Quick insert into %1$s:</string>
+    <string name="action_insert_formula">Insert Formula</string>
+    <string name="action_raw_syntax">Raw Syntax</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="title_advanced_panel">Advanced Mathematics</string>
+    <string name="title_history">History Tape</string>
+    <string name="action_clear">Clear</string>
+    <string name="empty_history_title">No calculations yet</string>
+    <string name="empty_history_tip">Evaluate any formula or integral to save it here</string>
+    <string name="action_use_expr">Expr</string>
+    <string name="action_use_result">Result</string>
+</resources>
